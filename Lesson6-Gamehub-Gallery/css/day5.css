@@ -24,10 +24,12 @@
   overflow: hidden;
   border-radius: 12px;
 }
+
 .split-media img {
   transition:
     transform 0.4s;
 }
+
 .split-media:hover img {
   transform: scale(1.06);
 }

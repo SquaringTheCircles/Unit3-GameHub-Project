@@ -6,7 +6,7 @@
   var TOTAL = 6, KEY = "gh5-tried";
   var tried = {};
   try { tried = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { tried = {}; }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(tried)); } catch (e) {} }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(tried)); } catch (e) { } }
   function $(s) { return document.querySelector(s); }
   function cs(el) { return getComputedStyle(el); }
   function num(v) { return parseFloat(v) || 0; }
