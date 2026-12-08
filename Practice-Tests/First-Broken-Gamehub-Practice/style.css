@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0c1223;
+    color: #f2f5fe;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+}
+
+.top,
+main {
+    width: min(960px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.top {
+    padding: 24px 0 18px;
+    border-bottom: 1px solid #38456a;
+}
+
+.brand,
+.eyebrow,
+.tag,
+.slot {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.brand {
+    margin: 0 0 16px;
+    color: #a3b9f9;
+}
+
+.brand span {
+    color: #ffb86b;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu a {
+    color: #e6edff;
+}
+
+.menu-meta {
+    display: inline-block;
+}
+
+.intro {
+    padding: 25px 0 22px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #75eccd;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(28px, 5vw, 56px);
+    letter-spacing: -1.5px;
+}
+
+.lead {
+    margin: 10px 0 0;
+    color: #bec9e2;
+    font-size: 18px;
+}
+
+.event-card {
+    border: 1px solid #4e6091;
+    border-radius: 14px;
+    background: #1a2644;
+}
+
+.event-card.featured {
+    background: #243456;
+    border-color: #7c9eff;
+}
+
+.event-card h2 {
+    margin: 8px 0;
+    font-size: 26px;
+}
+
+.event-card p {
+    margin: 0;
+    line-height: 1.55;
+}
+
+.tag {
+    color: #ffd398;
+}
+
+.event-card .slot {
+    margin-top: 9px;
+    color: #a7c1ff;
+}
+
+footer {
+    margin: 22px 0;
+    color: #bec9e2;
+    font-size: 14px;
+}
+
+/* Edit only this file. Add your rules below. */
+
+/* 1. Style only the menu's direct links. */
+
+/* 2 and 3. Add card spacing and build the event grid. */
+
+.event-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 18px;
+    justify-content: space-between;
+}
+
+.event-card.featured {
+    column-span: 2fr;
+}
